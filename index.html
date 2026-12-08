@@ -1,0 +1,954 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Casa Bella Clean Services | House & Detail Cleaning in Salem, MA</title>
+<meta name="description" content="Casa Bella Clean Services LLC — detail-focused residential and commercial cleaning in Salem, Massachusetts. 10 years in business. English & Spanish. Request your free quote.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --rose:#BB8082;          /* sampled from the Casa Bella logo */
+  --rose-deep:#9E6266;
+  --rose-soft:#EBD6D5;
+  --blush:#F6ECEA;
+  --cream:#FBF7F4;
+  --ink:#3A2427;           /* deep cocoa-rose, for dark sections */
+  --ink-2:#4E3437;
+  --text:#5B4A4C;
+  --muted:#8C7a7c;
+  --line:#E7DAD7;
+  --on-dark:#E9DCDA;
+  --serif:'Cormorant Garamond', Georgia, serif;
+  --sans:'Jost', 'Helvetica Neue', Helvetica, sans-serif;
+  --r:18px;
+  --wrap:1200px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--text);background:var(--cream);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:500;color:var(--ink);line-height:1.08;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(44px,6.4vw,88px)}
+h2{font-size:clamp(36px,4.4vw,58px)}
+h3{font-size:clamp(24px,2.2vw,30px)}
+h1 em,h2 em{font-style:italic;color:var(--rose)}
+p{text-wrap:pretty}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 28px}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:var(--rose-deep);margin-bottom:22px}
+.eyebrow::before{content:"";width:28px;height:1px;background:currentColor}
+.dark .eyebrow{color:var(--rose-soft)}
+.dark{background:var(--ink);color:var(--on-dark)}
+.dark h1,.dark h2,.dark h3{color:#fff}
+.dark h2 em,.dark h1 em{color:var(--rose-soft)}
+.lead{font-size:clamp(18px,1.5vw,20px);font-weight:300;max-width:56ch}
+section{padding:clamp(80px,10vw,140px) 0}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:54px;padding:0 30px;border-radius:999px;font-size:13px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;border:1px solid transparent;transition:background .3s,color .3s,border-color .3s,transform .3s}
+.btn .arr{transition:transform .3s}
+.btn:hover .arr{transform:translateX(4px)}
+.btn-rose{background:var(--rose);color:#fff}
+.btn-rose:hover{background:var(--rose-deep)}
+.btn-ink{background:var(--ink);color:#fff}
+.btn-ink:hover{background:var(--ink-2)}
+.btn-ghost{border-color:currentColor;background:transparent}
+.btn-ghost:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.dark .btn-ghost:hover{background:#fff;color:var(--ink);border-color:#fff}
+.btn-light{background:var(--blush);color:var(--ink)}
+.btn-light:hover{background:#fff}
+
+/* header */
+.topbar{background:var(--ink);color:var(--on-dark);font-size:13px;letter-spacing:.06em}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;min-height:40px;gap:20px}
+.topbar a:hover{color:#fff}
+.topbar .tb-right{display:flex;gap:24px}
+header.site{position:sticky;top:0;z-index:50;background:rgba(251,247,244,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s,box-shadow .3s}
+header.site.scrolled{border-color:var(--line);box-shadow:0 8px 30px -20px rgba(58,36,39,.35)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:88px;gap:24px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand img{height:64px;width:auto}
+.brand-txt{display:flex;flex-direction:column;line-height:1}
+.brand-txt b{font-family:var(--serif);font-weight:600;font-size:22px;color:var(--ink);letter-spacing:.06em;text-transform:uppercase}
+.brand-txt span{font-size:10.5px;letter-spacing:.34em;text-transform:uppercase;color:var(--rose-deep);margin-top:6px}
+.menu{display:flex;gap:6px;list-style:none}
+.menu a{display:block;padding:10px 16px;font-size:15px;border-radius:999px;position:relative;transition:color .25s}
+.menu a::after{content:"";position:absolute;left:16px;right:16px;bottom:5px;height:1px;background:var(--rose);transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.menu a:hover::after,.menu a.active::after{transform:scaleX(1)}
+.menu a.active{color:var(--ink)}
+.nav-cta{display:flex;gap:10px;align-items:center}
+.burger{display:none;width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:#fff;cursor:pointer;align-items:center;justify-content:center;flex-direction:column;gap:5px}
+.burger span{width:18px;height:1.5px;background:var(--ink);transition:transform .3s,opacity .3s}
+.burger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+.drawer{position:fixed;inset:0;z-index:45;background:var(--cream);padding:150px 28px 40px;display:flex;flex-direction:column;gap:6px;transform:translateY(-100%);transition:transform .5s cubic-bezier(.7,0,.2,1)}
+.drawer.open{transform:none}
+.drawer a.dl{font-family:var(--serif);font-size:40px;color:var(--ink);padding:6px 0;border-bottom:1px solid var(--line)}
+.drawer .btn{margin-top:24px}
+
+/* pages */
+.page{display:none}
+.page.active{display:block;animation:pageIn .7s cubic-bezier(.2,.7,.2,1)}
+@keyframes pageIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}
+
+/* hero */
+.hero{padding:0;background:var(--ink);position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;min-height:calc(100vh - 128px);max-height:900px}
+.hero-copy{padding:clamp(60px,8vw,120px) clamp(28px,5vw,80px) clamp(60px,6vw,90px) max(28px,calc((100vw - var(--wrap))/2 + 28px));display:flex;flex-direction:column;justify-content:center}
+.hero-copy .lead{color:var(--on-dark);margin:28px 0 40px}
+.hero-ctas{display:flex;gap:14px;flex-wrap:wrap}
+.hero-meta{display:flex;gap:36px;margin-top:56px;padding-top:30px;border-top:1px solid rgba(255,255,255,.12);flex-wrap:wrap}
+.hero-meta div{font-size:13px;letter-spacing:.08em;color:var(--on-dark)}
+.hero-meta b{display:block;font-family:var(--serif);font-weight:500;font-size:38px;color:#fff;letter-spacing:0;line-height:1;margin-bottom:6px}
+.hero-img{position:relative;overflow:hidden}
+.hero-img img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);animation:heroZoom 2.4s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes heroZoom{to{transform:scale(1)}}
+.hero-img::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--ink) 0%,rgba(58,36,39,0) 22%);z-index:1}
+.hero-badge{position:absolute;z-index:2;left:40px;bottom:40px;background:rgba(251,247,244,.95);backdrop-filter:blur(8px);border-radius:var(--r);padding:20px 24px;max-width:300px;box-shadow:0 20px 50px -20px rgba(0,0,0,.4)}
+.hero-badge q{font-family:var(--serif);font-style:italic;font-size:24px;line-height:1.2;color:var(--ink);quotes:none;display:block}
+.hero-badge small{display:block;margin-top:8px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--rose-deep)}
+.h1-line{display:block;overflow:hidden}
+.h1-line span{display:block;animation:lineUp 1.1s cubic-bezier(.2,.7,.2,1) both}
+.h1-line:nth-child(2) span{animation-delay:.12s}
+.h1-line:nth-child(3) span{animation-delay:.24s}
+@keyframes lineUp{from{transform:translateY(105%)}to{transform:none}}
+
+/* highlights card */
+.highlights{padding:0;position:relative;z-index:3;margin-top:-1px}
+.hl-card{background:#fff;border-radius:var(--r);display:grid;grid-template-columns:repeat(4,1fr);box-shadow:0 30px 70px -40px rgba(58,36,39,.35);transform:translateY(-50px);border:1px solid var(--line)}
+.hl{padding:32px 30px;border-right:1px solid var(--line)}
+.hl:last-child{border-right:0}
+.hl .star{width:42px;height:42px;border-radius:50%;background:var(--blush);display:grid;place-items:center;margin-bottom:16px;color:var(--rose)}
+.hl h4{font-family:var(--serif);font-size:23px;font-weight:500;color:var(--ink);margin-bottom:4px;line-height:1.15}
+.hl p{font-size:15px;color:var(--muted);line-height:1.5}
+
+/* intro */
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,110px);align-items:center}
+.stack{position:relative;aspect-ratio:4/4.6}
+.stack .a{position:absolute;left:0;top:0;width:72%;height:82%;border-radius:var(--r);overflow:hidden}
+.stack .b{position:absolute;right:0;bottom:0;width:52%;height:54%;border-radius:var(--r);overflow:hidden;border:8px solid var(--cream)}
+.stack img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.stack div:hover img{transform:scale(1.05)}
+.stack .seal{position:absolute;right:8%;top:6%;width:130px;height:130px;border-radius:50%;background:var(--rose);color:#fff;display:grid;place-items:center;text-align:center;font-family:var(--serif);line-height:1;z-index:2;box-shadow:0 20px 40px -18px rgba(158,98,102,.8)}
+.stack .seal b{font-size:50px;font-weight:500;display:block}
+.stack .seal span{font-family:var(--sans);font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+.intro-copy p+p{margin-top:18px}
+.intro-copy .lead{margin:26px 0 18px}
+.checks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px 24px;margin:30px 0 40px}
+.checks li{display:flex;gap:12px;align-items:baseline;font-size:16px;color:var(--ink)}
+.checks li::before{content:"";flex:none;width:7px;height:7px;transform:rotate(45deg) translateY(-2px);background:var(--rose)}
+
+/* services */
+.svc-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:60px;flex-wrap:wrap}
+.svc-head p{max-width:440px}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.svc{background:#fff;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s}
+.svc:hover{transform:translateY(-8px);box-shadow:0 30px 60px -35px rgba(58,36,39,.45)}
+.svc .ph{aspect-ratio:4/3;overflow:hidden;position:relative}
+.svc .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.svc:hover .ph img{transform:scale(1.06)}
+.svc .num{position:absolute;left:18px;top:18px;background:rgba(251,247,244,.92);border-radius:999px;padding:4px 14px;font-size:12px;letter-spacing:.18em;color:var(--ink)}
+.svc .bd{padding:28px 28px 30px;display:flex;flex-direction:column;flex:1}
+.svc h3{margin-bottom:10px}
+.svc p{font-size:15.5px;flex:1}
+.svc .more{margin-top:22px;display:inline-flex;gap:10px;align-items:center;font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--rose-deep);font-weight:500}
+.svc .more .arr{transition:transform .3s}
+.svc:hover .more .arr{transform:translateX(5px)}
+
+/* detail band */
+.detail{position:relative;overflow:hidden}
+.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,110px);align-items:center}
+.quote-big{font-family:var(--serif);font-style:italic;font-size:clamp(46px,6vw,84px);line-height:1;color:#fff}
+.quote-big em{color:var(--rose-soft)}
+.detail-list{list-style:none;border-top:1px solid rgba(255,255,255,.14)}
+.detail-list li{display:grid;grid-template-columns:60px 1fr;gap:10px;padding:24px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.detail-list .n{font-family:var(--serif);font-size:22px;color:var(--rose-soft)}
+.detail-list h4{font-family:var(--serif);font-weight:500;font-size:26px;color:#fff;line-height:1.2;margin-bottom:4px}
+.detail-list p{font-size:15.5px;color:var(--on-dark);opacity:.85}
+
+/* before/after */
+.ba-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.ba{position:relative;aspect-ratio:4/3;border-radius:var(--r);overflow:hidden;user-select:none;touch-action:pan-y;cursor:ew-resize;background:#ddd}
+.ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.ba .before{clip-path:inset(0 calc(100% - var(--pos,50%)) 0 0)}
+.ba .handle{position:absolute;top:0;bottom:0;left:var(--pos,50%);width:2px;background:#fff;transform:translateX(-1px);pointer-events:none}
+.ba .knob{position:absolute;top:50%;left:50%;width:54px;height:54px;border-radius:50%;background:#fff;transform:translate(-50%,-50%);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25);color:var(--ink);font-size:14px;letter-spacing:2px}
+.ba .tag{position:absolute;top:18px;padding:6px 14px;border-radius:999px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;background:rgba(58,36,39,.75);color:#fff;pointer-events:none}
+.ba .tag.l{left:18px}.ba .tag.r{right:18px;background:rgba(251,247,244,.92);color:var(--ink)}
+.ba input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:ew-resize;margin:0}
+.ba-cap{display:flex;justify-content:space-between;margin-top:14px;font-size:15px}
+.ba-cap b{font-family:var(--serif);font-weight:500;font-size:22px;color:var(--ink)}
+.note{font-size:13px;color:var(--muted);font-style:italic}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:60px}
+.step{padding:36px 32px;border-radius:var(--r);background:#fff;border:1px solid var(--line);position:relative}
+.step .n{font-family:var(--serif);font-size:64px;line-height:1;color:var(--rose-soft);margin-bottom:18px}
+.step h3{margin-bottom:10px}
+.step p{font-size:15.5px}
+
+/* reviews / promise */
+.promise{text-align:center}
+.promise .wrap{max-width:900px}
+.promise h2{margin-bottom:24px}
+.promise .lead{margin:0 auto 40px}
+.pay{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:40px}
+.pay span{padding:8px 18px;border:1px solid rgba(255,255,255,.22);border-radius:999px;font-size:13px;letter-spacing:.08em}
+
+/* CTA band */
+.cta-band{position:relative;padding:0}
+.cta-inner{position:relative;border-radius:calc(var(--r) + 6px);overflow:hidden;min-height:440px;display:flex;align-items:center}
+.cta-inner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cta-inner::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(58,36,39,.92) 0%,rgba(58,36,39,.7) 45%,rgba(58,36,39,.15) 100%)}
+.cta-copy{position:relative;z-index:2;padding:clamp(40px,6vw,80px);max-width:640px;color:var(--on-dark)}
+.cta-copy h2{color:#fff;margin-bottom:18px}
+.cta-copy h2 em{color:var(--rose-soft)}
+.cta-copy p{margin-bottom:34px}
+
+/* area + map */
+.area-grid{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(40px,6vw,90px);align-items:center}
+.map{border-radius:var(--r);overflow:hidden;aspect-ratio:4/3.2;border:1px solid var(--line);background:var(--blush)}
+.map iframe{width:100%;height:100%;border:0;filter:saturate(.6) sepia(.12)}
+.area-facts{margin-top:34px;display:grid;gap:0;border-top:1px solid var(--line)}
+.area-facts div{display:flex;justify-content:space-between;gap:20px;padding:16px 0;border-bottom:1px solid var(--line);font-size:16px}
+.area-facts span{color:var(--muted)}
+.area-facts b{font-weight:500;color:var(--ink);text-align:right}
+
+/* page hero (inner) */
+.phero{padding:clamp(80px,10vw,130px) 0 clamp(60px,7vw,90px);position:relative;overflow:hidden}
+.phero-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;align-items:end}
+.phero .lead{color:var(--on-dark)}
+.crumbs{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:var(--rose-soft);margin-bottom:24px}
+.crumbs a:hover{color:#fff}
+
+/* about */
+.about-split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,110px);align-items:center}
+.about-split.rev .media{order:2}
+.media{border-radius:var(--r);overflow:hidden;aspect-ratio:4/5}
+.media img{width:100%;height:100%;object-fit:cover}
+.values{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);border-left:1px solid var(--line);margin-top:60px}
+.val{padding:36px 28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff;transition:background .4s}
+.val:hover{background:var(--blush)}
+.val .k{font-size:12px;letter-spacing:.2em;color:var(--rose-deep);margin-bottom:40px;display:block}
+.val h3{font-size:26px;margin-bottom:8px}
+.val p{font-size:15px}
+.lang{display:flex;gap:14px;margin-top:30px;flex-wrap:wrap}
+.lang span{padding:10px 20px;border-radius:999px;background:var(--blush);color:var(--ink);font-size:15px}
+
+/* services page rows */
+.srow{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,90px);align-items:center;padding:clamp(50px,6vw,80px) 0;border-bottom:1px solid var(--line)}
+.srow:last-child{border-bottom:0}
+.srow:nth-child(even) .media{order:2}
+.srow .media{aspect-ratio:5/4}
+.srow .k{font-family:var(--serif);font-size:20px;color:var(--rose);display:block;margin-bottom:8px;font-style:italic}
+.srow h2{font-size:clamp(34px,3.6vw,48px);margin-bottom:18px}
+.srow ul{list-style:none;margin:24px 0 32px;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px}
+.srow li{display:flex;gap:12px;align-items:baseline;font-size:15.5px;color:var(--ink)}
+.srow li::before{content:"";flex:none;width:6px;height:6px;transform:rotate(45deg) translateY(-2px);background:var(--rose)}
+
+/* gallery page */
+.gal{columns:3 300px;column-gap:20px}
+.gal figure{break-inside:avoid;margin-bottom:20px;border-radius:var(--r);overflow:hidden;position:relative}
+.gal img{width:100%;transition:transform 1s}
+.gal figure:hover img{transform:scale(1.04)}
+.gal figcaption{position:absolute;left:14px;bottom:14px;background:rgba(251,247,244,.94);padding:6px 14px;border-radius:999px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(40px,6vw,90px);align-items:start}
+.c-card{background:var(--ink);color:var(--on-dark);border-radius:var(--r);padding:40px;position:sticky;top:120px}
+.c-card h3{color:#fff;margin-bottom:12px}
+.c-line{display:flex;flex-direction:column;padding:18px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.c-line span{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--rose-soft);margin-bottom:4px}
+.c-line a,.c-line b{font-family:var(--serif);font-size:24px;color:#fff;font-weight:500}
+.c-line a:hover{color:var(--rose-soft)}
+.c-card .btns{display:grid;gap:10px;margin-top:28px}
+form.quote{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:clamp(28px,4vw,48px)}
+form.quote h2{font-size:clamp(32px,3.4vw,44px);margin-bottom:8px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}
+.field{display:flex;flex-direction:column;gap:8px}
+.field.full{grid-column:1/-1}
+.field label{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);font-weight:500}
+.field label i{color:var(--rose);font-style:normal}
+.field input,.field select,.field textarea{width:100%;min-height:54px;padding:14px 18px;border:1px solid var(--line);border-radius:12px;background:var(--cream);font-size:16px;transition:border-color .25s,box-shadow .25s,background .25s;appearance:none;-webkit-appearance:none}
+.field select{background-image:linear-gradient(45deg,transparent 50%,var(--rose-deep) 50%),linear-gradient(135deg,var(--rose-deep) 50%,transparent 50%);background-position:calc(100% - 22px) 50%,calc(100% - 16px) 50%;background-size:6px 6px;background-repeat:no-repeat;padding-right:44px}
+.field textarea{min-height:130px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--rose);background:#fff;box-shadow:0 0 0 4px rgba(187,128,130,.15)}
+.field.err input,.field.err select{border-color:#B5484E}
+.field .em{font-size:13px;color:#B5484E;display:none}
+.field.err .em{display:block}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips label{cursor:pointer}
+.chips input{position:absolute;opacity:0;pointer-events:none}
+.chips span{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);font-size:15px;text-transform:none;letter-spacing:0;font-weight:400;color:var(--text);transition:all .25s;background:var(--cream)}
+.chips input:checked+span{background:var(--ink);color:#fff;border-color:var(--ink)}
+.chips input:focus-visible+span{box-shadow:0 0 0 3px rgba(187,128,130,.4)}
+.form-foot{display:flex;justify-content:space-between;align-items:center;gap:20px;margin-top:28px;flex-wrap:wrap}
+.form-foot p{font-size:14px;color:var(--muted);max-width:340px}
+.success{display:none;text-align:center;padding:40px 10px}
+.success .ok{width:80px;height:80px;border-radius:50%;background:var(--blush);display:grid;place-items:center;margin:0 auto 24px;color:var(--rose)}
+.success h2{margin-bottom:12px}
+.success p{max-width:440px;margin:0 auto 28px}
+form.quote.sent .fbody{display:none}
+form.quote.sent .success{display:block;animation:pageIn .6s}
+
+/* footer */
+footer.site{background:var(--ink);color:var(--on-dark);padding:90px 0 30px}
+.f-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:50px;padding-bottom:60px;border-bottom:1px solid rgba(255,255,255,.12)}
+.f-top img{height:110px;width:auto;margin-bottom:20px}
+.f-top h5{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--rose-soft);font-weight:500;margin-bottom:20px}
+.f-top ul{list-style:none;display:grid;gap:10px;font-size:15.5px}
+.f-top a:hover{color:#fff}
+.f-tag{font-family:var(--serif);font-style:italic;font-size:26px;color:#fff;line-height:1.2;max-width:300px}
+.f-bot{display:flex;justify-content:space-between;gap:20px;padding-top:28px;font-size:13px;opacity:.75;flex-wrap:wrap}
+.social{display:flex;gap:10px;margin-top:22px}
+.social a{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.2);display:grid;place-items:center;transition:background .3s}
+.social a:hover{background:var(--rose);border-color:var(--rose)}
+
+/* floating actions */
+.fab{position:fixed;right:22px;bottom:22px;z-index:40;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
+.fab a{display:flex;align-items:center;gap:10px;height:54px;padding:0 22px 0 18px;border-radius:999px;background:var(--rose);color:#fff;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;box-shadow:0 14px 30px -12px rgba(58,36,39,.55);transition:transform .3s,background .3s}
+.fab a:hover{transform:translateY(-3px);background:var(--rose-deep)}
+.fab a.msg{background:var(--ink)}
+.mbar{display:none}
+
+/* responsive */
+@media (max-width:1080px){
+  .menu,.nav-cta .btn-ghost{display:none}
+  .burger{display:flex}
+  .hl-card{grid-template-columns:1fr 1fr}
+  .hl:nth-child(2){border-right:0}
+  .hl:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .svc-grid{grid-template-columns:1fr 1fr}
+  .values{grid-template-columns:1fr 1fr}
+  .f-top{grid-template-columns:1fr 1fr}
+}
+@media (max-width:860px){
+  body{font-size:16px}
+  .topbar .tb-left{display:none}
+  .topbar .wrap{justify-content:center}
+  .nav{height:76px}
+  .brand img{height:52px}
+  .brand-txt b{font-size:18px}
+  .nav-cta .btn-rose{display:none}
+  .hero-grid{grid-template-columns:1fr;min-height:0;max-height:none}
+  .hero-copy{padding:56px 24px 110px}
+  .hero-img{height:420px;order:-1}
+  .hero-img::before{background:linear-gradient(0deg,var(--ink) 0%,rgba(58,36,39,0) 40%)}
+  .hero-badge{left:20px;bottom:20px;right:20px;max-width:none}
+  .hero-meta{gap:26px}
+  .hero-ctas .btn{width:100%}
+  .intro-grid,.detail-grid,.ba-grid,.area-grid,.about-split,.srow,.contact-grid,.phero-grid{grid-template-columns:1fr}
+  .about-split.rev .media,.srow:nth-child(even) .media{order:0}
+  .steps{grid-template-columns:1fr}
+  .checks,.srow ul{grid-template-columns:1fr}
+  .c-card{position:static}
+  .fgrid{grid-template-columns:1fr}
+  .fab{display:none}
+  .mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--ink);padding:10px 12px calc(10px + env(safe-area-inset-bottom));gap:10px;box-shadow:0 -10px 30px -10px rgba(0,0,0,.3)}
+  .mbar .btn{min-height:50px;padding:0 10px;font-size:12px;letter-spacing:.12em}
+  footer.site{padding-bottom:100px}
+  .cta-inner::after{background:rgba(58,36,39,.8)}
+}
+@media (max-width:560px){
+  .hl-card{grid-template-columns:1fr}
+  .hl{border-right:0;border-bottom:1px solid var(--line)}
+  .hl:last-child{border-bottom:0}
+  .svc-grid,.values{grid-template-columns:1fr}
+  .f-top{grid-template-columns:1fr}
+  .stack .seal{width:100px;height:100px}
+  .stack .seal b{font-size:38px}
+  .brand-txt{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+</style>
+<meta name="ext-resource-dependency" content="assets/living-coastal.jpg" data-resource-id="living_coastal" />
+<meta name="ext-resource-dependency" content="assets/cleaner-kitchen.jpg" data-resource-id="cleaner_kitchen" />
+<meta name="ext-resource-dependency" content="assets/clean-room.jpg" data-resource-id="clean_room" />
+<meta name="ext-resource-dependency" content="assets/living-white.jpg" data-resource-id="living_white" />
+<meta name="ext-resource-dependency" content="assets/hero-living.jpg" data-resource-id="hero_living" />
+<template id="__bundler_thumbnail" data-bg-color="#3A2427"><svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg"><rect width="1200" height="800" fill="#3A2427"/><path d="M600 300 L630 390 L720 400 L630 410 L600 500 L570 410 L480 400 L570 390 Z" fill="#BB8082"/></svg></template>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <div class="tb-left">Detail-focused cleaning · Salem, Massachusetts · Hablamos Español</div>
+    <div class="tb-right">
+      <a href="https://www.facebook.com/CasaBellaCleanServicesLLC/" target="_blank" rel="noopener">Facebook</a>
+      <a href="#contact" data-link>Free Quote →</a>
+    </div>
+  </div>
+</div>
+
+<header class="site" id="hdr">
+  <div class="wrap nav">
+    <a href="#home" class="brand" data-link aria-label="Casa Bella Clean Services — home">
+      <img src="assets/logo-rose.png" alt="Casa Bella Clean logo">
+      <div class="brand-txt"><b>Casa Bella</b><span>Clean Services</span></div>
+    </a>
+    <nav aria-label="Main">
+      <ul class="menu">
+        <li><a href="#home" data-link>Home</a></li>
+        <li><a href="#about" data-link>About</a></li>
+        <li><a href="#services" data-link>Services</a></li>
+        <li><a href="#gallery" data-link>Before &amp; After</a></li>
+        <li><a href="#contact" data-link>Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-ghost js-call" href="#contact" data-link>Call / Text</a>
+      <a class="btn btn-rose" href="#contact" data-link>Free Quote <span class="arr">→</span></a>
+      <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <a class="dl" href="#home" data-link>Home</a>
+  <a class="dl" href="#about" data-link>About Us</a>
+  <a class="dl" href="#services" data-link>Our Services</a>
+  <a class="dl" href="#gallery" data-link>Before &amp; After</a>
+  <a class="dl" href="#contact" data-link>Contact</a>
+  <a class="btn btn-rose" href="#contact" data-link>Get a Free Quote <span class="arr">→</span></a>
+</div>
+
+<main>
+<!-- ================= HOME ================= -->
+<div class="page" id="p-home" data-screen-label="01 Home">
+
+  <section class="hero">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="eyebrow">Casa Bella Clean Services · Salem, MA</div>
+        <h1 style="color:#fff">
+          <span class="h1-line"><span>A beautiful home</span></span>
+          <span class="h1-line"><span>lives in the</span></span>
+          <span class="h1-line"><span><em>details.</em></span></span>
+        </h1>
+        <p class="lead">Thoughtful, detail-focused cleaning for homes and businesses across Salem and the North Shore — baseboards, corners, behind the toilet, under the bed. Ten years of making houses feel like a <em style="font-family:var(--serif);font-size:1.15em">casa bella</em>.</p>
+        <div class="hero-ctas">
+          <a href="#contact" data-link class="btn btn-light">Get a Free Quote <span class="arr">→</span></a>
+          <a href="#contact" data-link class="btn btn-ghost" style="color:#fff">Book a Cleaning</a>
+        </div>
+        <div class="hero-meta">
+          <div><b>10</b>Years in business</div>
+          <div><b>EN · ES</b>We speak English &amp; Spanish</div>
+          <div><b>Free</b>No-obligation quotes</div>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="assets/hero-living.jpg" alt="Bright, freshly cleaned open-plan living room">
+        <div class="hero-badge">
+          <q>“The detail is our luxury.”</q>
+          <small>— The Casa Bella promise</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="highlights">
+    <div class="wrap">
+      <div class="hl-card">
+        <div class="hl reveal"><div class="star"><svg width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></div><h4>Detail-obsessed</h4><p>The spots others skip are where we start.</p></div>
+        <div class="hl reveal d1"><div class="star"><svg width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></div><h4>10 years of experience</h4><p>A decade of homes cared for, start to finish.</p></div>
+        <div class="hl reveal d2"><div class="star"><svg width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></div><h4>Bilingual team</h4><p>Clear communication in English or Spanish.</p></div>
+        <div class="hl reveal d3"><div class="star"><svg width="18" height="18" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></div><h4>Easy payment</h4><p>Cash, Cash App, Venmo or Zelle.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:60px">
+    <div class="wrap intro-grid">
+      <div class="stack reveal">
+        <div class="a"><img src="assets/cleaner-kitchen.jpg" alt="Cleaner wiping a kitchen counter with a microfiber cloth"></div>
+        <div class="b"><img src="assets/living-white.jpg" alt="Spotless dining and living area"></div>
+        <div class="seal"><div><b>10</b><span>years of<br>detail</span></div></div>
+      </div>
+      <div class="intro-copy">
+        <div class="eyebrow reveal">Welcome to Casa Bella</div>
+        <h2 class="reveal d1">Cleaning that feels <em>personal</em>, not rushed.</h2>
+        <p class="lead reveal d2">Casa Bella Clean Services is a Salem-based cleaning company led by Branny Rodriguez. For ten years we’ve built our reputation one room — and one corner — at a time.</p>
+        <p class="reveal d2">We believe a clean home isn’t about a quick wipe of the surfaces you can see. It’s the baseboards, the edges, the space behind the toilet and the dust under the bed. That’s where we focus, so you can simply come home and breathe.</p>
+        <ul class="checks reveal d3">
+          <li>Baseboards &amp; corners</li>
+          <li>Behind toilets</li>
+          <li>Under beds</li>
+          <li>Homes &amp; businesses</li>
+        </ul>
+        <div class="reveal d3" style="display:flex;gap:12px;flex-wrap:wrap">
+          <a href="#about" data-link class="btn btn-ink">Our Story <span class="arr">→</span></a>
+          <a href="#contact" data-link class="btn btn-ghost">Free Quote</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--blush)">
+    <div class="wrap">
+      <div class="svc-head">
+        <div>
+          <div class="eyebrow reveal">What we do</div>
+          <h2 class="reveal d1">Cleaning tailored to <em>how you live</em>.</h2>
+        </div>
+        <p class="reveal d2">From weekly upkeep to a top-to-bottom reset, every visit follows the same rule: no corner left behind.</p>
+      </div>
+      <div class="svc-grid" id="home-svcs"></div>
+      <div style="text-align:center;margin-top:50px" class="reveal"><a href="#services" data-link class="btn btn-ghost">View All Services <span class="arr">→</span></a></div>
+    </div>
+  </section>
+
+  <section class="dark detail">
+    <div class="wrap detail-grid">
+      <div>
+        <div class="eyebrow reveal">Why choose Casa Bella</div>
+        <p class="quote-big reveal d1">“The detail is <em>our luxury.</em>”</p>
+        <p class="reveal d2" style="margin-top:30px;max-width:44ch;opacity:.9">It’s more than a slogan — it’s how Branny has run Casa Bella for a decade. Here’s what you can expect every time we walk through your door.</p>
+        <a href="#contact" data-link class="btn btn-light reveal d3" style="margin-top:36px">Get a Free Quote <span class="arr">→</span></a>
+      </div>
+      <ul class="detail-list">
+        <li class="reveal"><span class="n">01</span><div><h4>Attention to detail</h4><p>Baseboards, corners, behind and under — the places that make a home truly clean.</p></div></li>
+        <li class="reveal d1"><span class="n">02</span><div><h4>Reliable &amp; experienced</h4><p>Ten years in business means a process refined over thousands of hours of real cleaning.</p></div></li>
+        <li class="reveal d2"><span class="n">03</span><div><h4>Personalized to you</h4><p>Tell us your priorities and we’ll shape each visit around your home and schedule.</p></div></li>
+        <li class="reveal d3"><span class="n">04</span><div><h4>English &amp; Spanish</h4><p>Communicate comfortably — hablamos español.</p></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="svc-head">
+        <div>
+          <div class="eyebrow reveal">Before &amp; after</div>
+          <h2 class="reveal d1">Spaces brought <em>back to life</em>.</h2>
+        </div>
+        <p class="reveal d2">Drag the slider to compare. <span class="note">Concept imagery — to be replaced with Casa Bella’s own job photos.</span></p>
+      </div>
+      <div class="ba-grid">
+        <div class="reveal">
+          <div class="ba"><img src="assets/after-kitchen.jpg" alt="Kitchen after cleaning"><img class="before" src="assets/before-kitchen.jpg" alt="Kitchen before cleaning"><span class="tag l">Before</span><span class="tag r">After</span><div class="handle"><div class="knob">‹ ›</div></div><input type="range" min="0" max="100" value="50" aria-label="Before and after comparison — kitchen"></div>
+          <div class="ba-cap"><b>Kitchen reset</b><span>Deep Cleaning</span></div>
+        </div>
+        <div class="reveal d1">
+          <div class="ba"><img src="assets/clean-room.jpg" alt="Room after cleaning"><img class="before" src="assets/empty-room.jpg" alt="Room before cleaning"><span class="tag l">Before</span><span class="tag r">After</span><div class="handle"><div class="knob">‹ ›</div></div><input type="range" min="0" max="100" value="50" aria-label="Before and after comparison — room"></div>
+          <div class="ba-cap"><b>Empty-room turnover</b><span>Move-In / Move-Out</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--blush)">
+    <div class="wrap">
+      <div class="eyebrow reveal">How it works</div>
+      <h2 class="reveal d1">Three steps to a <em>cleaner home</em>.</h2>
+      <div class="steps">
+        <div class="step reveal"><div class="n">01</div><h3>Request a quote</h3><p>Tell us about your space and what you need — it’s free, with no obligation to book.</p></div>
+        <div class="step reveal d1"><div class="n">02</div><h3>Pick your date</h3><p>We confirm the details, the price and a time that works around your schedule.</p></div>
+        <div class="step reveal d2"><div class="n">03</div><h3>Come home to clean</h3><p>We take care of every corner. You walk in, relax and enjoy your casa bella.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark promise">
+    <div class="wrap">
+      <div class="eyebrow reveal" style="justify-content:center">Our clients</div>
+      <h2 class="reveal d1">Hear it from the people we <em>clean for</em>.</h2>
+      <p class="lead reveal d2" style="color:var(--on-dark)">Our clients share their experiences on our Facebook page. Read their reviews, see recent work and send us a message — we’d love to welcome you too.</p>
+      <div class="reveal d3" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+        <a class="btn btn-light" href="https://www.facebook.com/CasaBellaCleanServicesLLC/reviews" target="_blank" rel="noopener">Read Reviews on Facebook <span class="arr">↗</span></a>
+        <a class="btn btn-ghost" style="color:#fff" href="https://m.me/CasaBellaCleanServicesLLC" target="_blank" rel="noopener">Message Us</a>
+      </div>
+      <div class="pay reveal d3"><span>Cash</span><span>Cash App</span><span>Venmo</span><span>Zelle</span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap area-grid">
+      <div>
+        <div class="eyebrow reveal">Where we clean</div>
+        <h2 class="reveal d1">Proudly based in <em>Salem, MA</em>.</h2>
+        <p class="reveal d2" style="margin-top:20px">Serving homes and businesses in Salem and nearby North Shore communities. Not sure if we reach you? Ask — we’re happy to check.</p>
+        <div class="area-facts reveal d3">
+          <div><span>Home base</span><b>Salem, Massachusetts</b></div>
+          <div><span>Languages</span><b>English &amp; Spanish</b></div>
+          <div><span>Payment</span><b>Cash · Cash App · Venmo · Zelle</b></div>
+          <div><span>Quotes</span><b>Free, no obligation</b></div>
+        </div>
+      </div>
+      <div class="map reveal d1"><iframe title="Map of Salem, Massachusetts" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Salem,%20MA&t=&z=12&ie=UTF8&iwloc=&output=embed"></iframe></div>
+    </div>
+  </section>
+
+  <section class="cta-band" style="padding-bottom:clamp(80px,10vw,130px)">
+    <div class="wrap">
+      <div class="cta-inner reveal">
+        <img src="assets/kitchen-sunny.jpg" alt="" aria-hidden="true">
+        <div class="cta-copy">
+          <div class="eyebrow">Ready when you are</div>
+          <h2>Let’s make your home a <em>casa bella</em>.</h2>
+          <p>Share a few details and we’ll get back to you with a free, no-obligation quote.</p>
+          <div style="display:flex;gap:12px;flex-wrap:wrap">
+            <a href="#contact" data-link class="btn btn-light">Get a Free Quote <span class="arr">→</span></a>
+            <a href="#contact" data-link class="btn btn-ghost js-call" style="color:#fff">Call / Text Us</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= ABOUT ================= -->
+<div class="page" id="p-about" data-screen-label="02 About">
+  <section class="phero dark">
+    <div class="wrap phero-grid">
+      <div>
+        <div class="crumbs"><a href="#home" data-link>Home</a> / About</div>
+        <h1>A decade of caring for <em>every corner</em>.</h1>
+      </div>
+      <p class="lead">Casa Bella Clean Services LLC is a Salem, Massachusetts cleaning company built on one simple idea: real clean lives in the details.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap about-split">
+      <div class="media reveal"><img src="assets/cleaner-table.jpg" alt="Gloved hand polishing a tabletop with a cloth"></div>
+      <div>
+        <div class="eyebrow reveal">Our story</div>
+        <h2 class="reveal d1">Meet <em>Casa Bella</em>.</h2>
+        <p class="lead reveal d2" style="margin:24px 0 18px">For ten years, owner Branny Rodriguez and the Casa Bella team have been helping families and businesses enjoy spaces that feel fresh, calm and cared for.</p>
+        <p class="reveal d2">Our name means “beautiful home” — and that’s exactly what we aim to leave behind. We clean the way we’d want our own homes cleaned: carefully, respectfully and thoroughly, with special attention to the places that are easy to overlook.</p>
+        <div class="lang reveal d3"><span>English</span><span>Español</span><span>Salem, MA</span></div>
+        <a href="#contact" data-link class="btn btn-ink reveal d3" style="margin-top:34px">Come Meet Us <span class="arr">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="dark">
+    <div class="wrap about-split rev">
+      <div class="media reveal"><img src="assets/living-coastal.jpg" alt="Clean, bright family living room"></div>
+      <div>
+        <div class="eyebrow reveal">Our approach</div>
+        <h2 class="reveal d1">The detail is <em>our luxury</em>.</h2>
+        <p class="reveal d2" style="margin-top:24px;opacity:.9">Surfaces that look clean aren’t the finish line. We move to the edges: baseboards and corners, behind toilets, under beds. It’s slower, more careful work — and it’s the difference you notice when you walk back in.</p>
+        <ul class="detail-list reveal d3" style="margin-top:34px">
+          <li><span class="n">01</span><div><h4>We listen first</h4><p>Your priorities shape the plan for every visit.</p></div></li>
+          <li><span class="n">02</span><div><h4>We clean thoroughly</h4><p>Room by room, top to bottom, corner to corner.</p></div></li>
+          <li><span class="n">03</span><div><h4>We respect your home</h4><p>Care and courtesy are part of the service.</p></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="eyebrow reveal">What we stand for</div>
+      <h2 class="reveal d1">Why clients choose <em>Casa Bella</em>.</h2>
+      <div class="values">
+        <div class="val reveal"><span class="k">01 — DETAIL</span><h3>Attention to detail</h3><p>The hidden spots get the same care as the obvious ones.</p></div>
+        <div class="val reveal d1"><span class="k">02 — RELIABILITY</span><h3>Dependable service</h3><p>Ten years of showing up and doing the job right.</p></div>
+        <div class="val reveal d2"><span class="k">03 — PROFESSIONALISM</span><h3>Professional approach</h3><p>Clear communication, respectful conduct, quality results.</p></div>
+        <div class="val reveal d3"><span class="k">04 — YOU</span><h3>Customer-focused</h3><p>Personalized cleaning built around your home and needs.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band" style="padding-bottom:clamp(80px,10vw,130px)">
+    <div class="wrap"><div class="cta-inner reveal"><img src="assets/living-blue.jpg" alt="" aria-hidden="true"><div class="cta-copy"><h2>Ready for a <em>spotless</em> space?</h2><p>Request your free quote today — no obligation to book.</p><a href="#contact" data-link class="btn btn-light">Get a Free Quote <span class="arr">→</span></a></div></div></div>
+  </section>
+</div>
+
+<!-- ================= SERVICES ================= -->
+<div class="page" id="p-services" data-screen-label="03 Services">
+  <section class="phero dark">
+    <div class="wrap phero-grid">
+      <div>
+        <div class="crumbs"><a href="#home" data-link>Home</a> / Services</div>
+        <h1>Our cleaning <em>services</em>.</h1>
+      </div>
+      <p class="lead">Residential and commercial cleaning in Salem, MA — every service delivered with the Casa Bella attention to detail.</p>
+    </div>
+  </section>
+  <section style="padding-top:20px">
+    <div class="wrap" id="svc-rows"></div>
+  </section>
+  <section class="cta-band" style="padding-bottom:clamp(80px,10vw,130px)">
+    <div class="wrap"><div class="cta-inner reveal"><img src="assets/after-kitchen.jpg" alt="" aria-hidden="true"><div class="cta-copy"><h2>Not sure which service <em>fits</em>?</h2><p>Tell us about your space and we’ll recommend the right clean — free quote, no obligation.</p><a href="#contact" data-link class="btn btn-light">Get a Free Quote <span class="arr">→</span></a></div></div></div>
+  </section>
+</div>
+
+<!-- ================= GALLERY ================= -->
+<div class="page" id="p-gallery" data-screen-label="04 Before & After">
+  <section class="phero dark">
+    <div class="wrap phero-grid">
+      <div>
+        <div class="crumbs"><a href="#home" data-link>Home</a> / Before &amp; After</div>
+        <h1>The <em>transformation</em> gallery.</h1>
+      </div>
+      <p class="lead">Drag each slider to see the difference a detail-focused clean makes.</p>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <div class="ba-grid">
+        <div class="reveal">
+          <div class="ba"><img src="assets/after-kitchen.jpg" alt="Kitchen after cleaning"><img class="before" src="assets/before-kitchen.jpg" alt="Kitchen before cleaning"><span class="tag l">Before</span><span class="tag r">After</span><div class="handle"><div class="knob">‹ ›</div></div><input type="range" min="0" max="100" value="50" aria-label="Before and after — kitchen"></div>
+          <div class="ba-cap"><b>Kitchen reset</b><span>Deep Cleaning</span></div>
+        </div>
+        <div class="reveal d1">
+          <div class="ba"><img src="assets/clean-room.jpg" alt="Room after cleaning"><img class="before" src="assets/empty-room.jpg" alt="Room before cleaning"><span class="tag l">Before</span><span class="tag r">After</span><div class="handle"><div class="knob">‹ ›</div></div><input type="range" min="0" max="100" value="50" aria-label="Before and after — room"></div>
+          <div class="ba-cap"><b>Empty-room turnover</b><span>Move-In / Move-Out</span></div>
+        </div>
+      </div>
+      <p class="note reveal" style="margin:22px 0 80px">Concept imagery for presentation — to be replaced with Casa Bella’s real before-and-after job photos.</p>
+
+      <div class="eyebrow reveal">Finished spaces</div>
+      <h2 class="reveal d1" style="margin-bottom:50px">Clean, calm, <em>cared for</em>.</h2>
+      <div class="gal">
+        <figure class="reveal"><img src="assets/hero-living.jpg" alt="Clean open living room" loading="lazy"><figcaption>Living room</figcaption></figure>
+        <figure class="reveal d1"><img src="assets/kitchen-modern.jpg" alt="Spotless white kitchen" loading="lazy"><figcaption>Kitchen</figcaption></figure>
+        <figure class="reveal d2"><img src="assets/living-coastal.jpg" alt="Family room" loading="lazy"><figcaption>Family room</figcaption></figure>
+        <figure class="reveal"><img src="assets/living-white.jpg" alt="Dining area" loading="lazy"><figcaption>Dining</figcaption></figure>
+        <figure class="reveal d1"><img src="assets/kitchen-sunny.jpg" alt="Sunny kitchen" loading="lazy"><figcaption>Kitchen</figcaption></figure>
+        <figure class="reveal d2"><img src="assets/living-blue.jpg" alt="Apartment living room" loading="lazy"><figcaption>Apartment</figcaption></figure>
+      </div>
+      <div style="text-align:center;margin-top:50px" class="reveal"><a class="btn btn-ghost" href="https://www.facebook.com/CasaBellaCleanServicesLLC/photos" target="_blank" rel="noopener">See More on Facebook <span class="arr">↗</span></a></div>
+    </div>
+  </section>
+</div>
+
+<!-- ================= CONTACT ================= -->
+<div class="page" id="p-contact" data-screen-label="05 Contact">
+  <section class="phero dark">
+    <div class="wrap phero-grid">
+      <div>
+        <div class="crumbs"><a href="#home" data-link>Home</a> / Contact</div>
+        <h1>Get your <em>free quote</em>.</h1>
+      </div>
+      <p class="lead">It’s free, with no obligation to book. Tell us a little about your space and we’ll be in touch.</p>
+    </div>
+  </section>
+  <section>
+    <div class="wrap contact-grid">
+      <aside class="c-card reveal">
+        <h3>Talk to Casa Bella</h3>
+        <p style="opacity:.85">Prefer to reach out directly? We speak English &amp; Spanish.</p>
+        <div class="c-line js-phone-line" style="display:none"><span>Call or text</span><a class="js-phone" href="#"></a></div>
+        <div class="c-line"><span>Facebook</span><a href="https://www.facebook.com/CasaBellaCleanServicesLLC/" target="_blank" rel="noopener">@CasaBellaCleanServicesLLC</a></div>
+        <div class="c-line"><span>Based in</span><b>Salem, Massachusetts</b></div>
+        <div class="c-line" style="border:0"><span>We accept</span><b style="font-size:20px">Cash · Cash App · Venmo · Zelle</b></div>
+        <div class="btns">
+          <a class="btn btn-rose js-call-direct" href="#" style="display:none">Call Now</a>
+          <a class="btn btn-light js-wa" href="#" target="_blank" rel="noopener" style="display:none">WhatsApp</a>
+          <a class="btn btn-light" href="https://m.me/CasaBellaCleanServicesLLC" target="_blank" rel="noopener">Message on Messenger <span class="arr">↗</span></a>
+        </div>
+      </aside>
+
+      <form class="quote reveal d1" id="quote" novalidate>
+        <div class="fbody">
+          <div class="eyebrow">Quote request</div>
+          <h2>Tell us about your <em>space</em>.</h2>
+          <div class="fgrid">
+            <div class="field"><label for="f-name">Full name <i>*</i></label><input id="f-name" name="name" autocomplete="name" required><span class="em">Please enter your name.</span></div>
+            <div class="field"><label for="f-phone">Phone <i>*</i></label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required><span class="em">Please enter a phone number.</span></div>
+            <div class="field full"><label for="f-email">Email <i>*</i></label><input id="f-email" name="email" type="email" autocomplete="email" required><span class="em">Please enter a valid email.</span></div>
+            <div class="field"><label for="f-service">Cleaning service <i>*</i></label>
+              <select id="f-service" name="service" required>
+                <option value="">Select a service</option>
+              </select><span class="em">Please choose a service.</span></div>
+            <div class="field"><label for="f-date">Preferred date</label><input id="f-date" name="date" type="date"></div>
+            <div class="field full"><label>Property type</label>
+              <div class="chips" role="radiogroup" aria-label="Property type">
+                <label><input type="radio" name="property" value="House" checked><span>House</span></label>
+                <label><input type="radio" name="property" value="Apartment / Condo"><span>Apartment / Condo</span></label>
+                <label><input type="radio" name="property" value="Office / Commercial"><span>Office / Commercial</span></label>
+                <label><input type="radio" name="property" value="Other"><span>Other</span></label>
+              </div>
+            </div>
+            <div class="field full"><label for="f-lang">Preferred language</label>
+              <div class="chips" role="radiogroup" aria-label="Preferred language">
+                <label><input type="radio" name="lang" value="English" checked><span>English</span></label>
+                <label><input type="radio" name="lang" value="Español"><span>Español</span></label>
+              </div>
+            </div>
+            <div class="field full"><label for="f-msg">Additional details</label><textarea id="f-msg" name="details" placeholder="Bedrooms, bathrooms, pets, areas that need extra attention…"></textarea></div>
+          </div>
+          <div class="form-foot">
+            <p>By submitting, you agree to be contacted about your quote. No obligation to book.</p>
+            <button class="btn btn-ink" type="submit">Request My Free Quote <span class="arr">→</span></button>
+          </div>
+        </div>
+        <div class="success" role="status" aria-live="polite">
+          <div class="ok"><svg width="30" height="30" viewBox="0 0 24 24"><path fill="currentColor" d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg></div>
+          <h2>Thank you, <em id="s-name">friend</em>!</h2>
+          <p>Your quote request has been received. Casa Bella will reach out shortly to confirm the details. For a faster reply, send us a quick message on Messenger.</p>
+          <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+            <a class="btn btn-rose" href="https://m.me/CasaBellaCleanServicesLLC" target="_blank" rel="noopener">Open Messenger <span class="arr">↗</span></a>
+            <button class="btn btn-ghost" type="button" id="again">New Request</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+  <section style="padding-top:0">
+    <div class="wrap"><div class="map reveal" style="aspect-ratio:21/8"><iframe title="Map of Salem, Massachusetts" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Salem,%20MA&t=&z=12&ie=UTF8&iwloc=&output=embed"></iframe></div></div>
+  </section>
+</div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="f-top">
+      <div>
+        <img src="assets/logo-white.png" alt="Casa Bella Clean logo">
+        <p class="f-tag">The detail is our luxury.</p>
+        <div class="social">
+          <a href="https://www.facebook.com/CasaBellaCleanServicesLLC/" target="_blank" rel="noopener" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentColor" d="M14 8V6c0-.9.6-1 1-1h3V1h-4c-3.3 0-4 2.4-4 4v3H7v4h3v11h4V12h3.4l.6-4z"/></svg></a>
+          <a href="https://m.me/CasaBellaCleanServicesLLC" target="_blank" rel="noopener" aria-label="Messenger"><svg width="16" height="16" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2C6.5 2 2 6.1 2 11.3c0 2.9 1.4 5.5 3.7 7.2V22l3.4-1.9c.9.3 1.9.4 2.9.4 5.5 0 10-4.1 10-9.2S17.5 2 12 2z"/></svg></a>
+        </div>
+      </div>
+      <div><h5>Explore</h5><ul><li><a href="#home" data-link>Home</a></li><li><a href="#about" data-link>About Us</a></li><li><a href="#services" data-link>Services</a></li><li><a href="#gallery" data-link>Before &amp; After</a></li><li><a href="#contact" data-link>Contact</a></li></ul></div>
+      <div><h5>Services</h5><ul id="f-svcs"></ul></div>
+      <div><h5>Contact</h5><ul>
+        <li class="js-phone-li" style="display:none"><a class="js-phone" href="#"></a></li>
+        <li>Salem, Massachusetts</li>
+        <li>English &amp; Español</li>
+        <li><a href="#contact" data-link>Request a free quote →</a></li>
+      </ul></div>
+    </div>
+    <div class="f-bot"><span>© <span id="yr"></span> Casa Bella Clean Services LLC. All rights reserved.</span><span>Salem, MA · Residential &amp; Commercial Cleaning</span></div>
+  </div>
+</footer>
+
+<div class="fab">
+  <a class="msg" href="https://m.me/CasaBellaCleanServicesLLC" target="_blank" rel="noopener">Message Us</a>
+  <a href="#contact" data-link>Free Quote →</a>
+</div>
+<div class="mbar">
+  <a class="btn btn-ghost js-call" href="#contact" data-link style="color:#fff">Call / Text</a>
+  <a class="btn btn-rose" href="#contact" data-link>Free Quote</a>
+</div>
+
+<script>
+/* ---------- Business config: fill in once confirmed by the client ---------- */
+const CASA_BELLA = {
+  phone: "",       // e.g. "(978) 555-0123" — shows click-to-call everywhere when set
+  whatsapp: ""     // e.g. "19785550123" — shows WhatsApp button when set
+};
+
+const R=(id,p)=>(window.__resources&&window.__resources[id])||p;
+const SERVICES = [
+  {k:"house", name:"House Cleaning", img:R("living_coastal","assets/living-coastal.jpg"), short:"Recurring or one-time cleaning that keeps your home fresh, tidy and comfortable.",
+   long:"Our core service: a thorough, room-by-room clean of your home on a schedule that works for you — weekly, every other week, monthly or one time.",
+   list:["Dusting & surface wiping","Kitchen counters & appliances","Bathrooms sanitized","Floors vacuumed & mopped","Baseboards & corners","Beds made, trash out"]},
+  {k:"deep", name:"Deep / Detail Cleaning", img:R("cleaner_kitchen","assets/cleaner-kitchen.jpg"), short:"A top-to-bottom reset for the spots regular cleaning doesn’t reach.",
+   long:"Our signature. We go deeper into the details — the build-up behind, under and around — for a clean you can really feel.",
+   list:["Behind toilets & fixtures","Under beds & furniture","Detailed baseboards","Door frames & switches","Cabinet fronts","Edges & corners"]},
+  {k:"move", name:"Move-In / Move-Out", img:R("clean_room","assets/clean-room.jpg"), short:"Empty-home cleaning so you can hand over the keys — or move in — with confidence.",
+   long:"Moving is stressful enough. We clean the empty space from top to bottom so it’s ready for its next chapter.",
+   list:["Inside cabinets & drawers","Appliances wiped down","Bathrooms fully cleaned","Floors & baseboards","Windowsills & tracks","Closets & shelving"]},
+  {k:"commercial", name:"Office & Commercial", img:R("living_white","assets/living-white.jpg"), short:"Clean, welcoming workspaces for your team and your clients.",
+   long:"From small offices to shared spaces, we bring the same attention to detail to your business — on a schedule that suits your hours.",
+   list:["Desks & common areas","Restrooms","Kitchens & break rooms","Floors & entryways","Trash & recycling","Custom schedules"]},
+  {k:"windows", name:"Window Cleaning", img:R("hero_living","assets/hero-living.jpg"), short:"Streak-free glass that lets the light back into your home.",
+   long:"Add sparkling windows to any visit. Let us know how many windows need attention and we’ll include them in your quote.",
+   list:["Interior glass","Sills & frames","Tracks wiped","Streak-free finish"]}
+];
+
+/* render services */
+const homeSvcs = document.getElementById('home-svcs');
+SERVICES.slice(0,3).forEach((s,i)=>{
+  homeSvcs.insertAdjacentHTML('beforeend',`<a href="#services" data-link class="svc reveal d${i}"><div class="ph"><img src="${s.img}" alt="${s.name}" loading="lazy"><span class="num">0${i+1}</span></div><div class="bd"><h3>${s.name}</h3><p>${s.short}</p><span class="more">Learn more <span class="arr">→</span></span></div></a>`);
+});
+const rows = document.getElementById('svc-rows');
+SERVICES.forEach((s,i)=>{
+  rows.insertAdjacentHTML('beforeend',`<article class="srow" id="svc-${s.k}"><div class="media reveal"><img src="${s.img}" alt="${s.name}" loading="lazy"></div><div><span class="k reveal">Service 0${i+1}</span><h2 class="reveal d1">${s.name}</h2><p class="reveal d2">${s.long}</p><ul class="reveal d2">${s.list.map(l=>`<li>${l}</li>`).join('')}</ul><a href="#contact" data-link data-svc="${s.name}" class="btn btn-ink reveal d3">Quote This Service <span class="arr">→</span></a></div></article>`);
+});
+const sel = document.getElementById('f-service');
+SERVICES.forEach(s=>sel.insertAdjacentHTML('beforeend',`<option>${s.name}</option>`));
+sel.insertAdjacentHTML('beforeend','<option>Not sure — please advise</option>');
+document.getElementById('f-svcs').innerHTML = SERVICES.map(s=>`<li><a href="#services" data-link>${s.name}</a></li>`).join('');
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+/* contact config */
+if (CASA_BELLA.phone){
+  const tel = 'tel:' + CASA_BELLA.phone.replace(/[^\d+]/g,'');
+  document.querySelectorAll('.js-call').forEach(a=>{a.href=tel;a.removeAttribute('data-link');a.textContent='Call Now';});
+  document.querySelectorAll('.js-phone').forEach(a=>{a.href=tel;a.textContent=CASA_BELLA.phone;});
+  document.querySelectorAll('.js-phone-line,.js-phone-li').forEach(e=>e.style.display='');
+  document.querySelectorAll('.js-call-direct').forEach(a=>{a.href=tel;a.style.display='';});
+}
+if (CASA_BELLA.whatsapp){
+  document.querySelectorAll('.js-wa').forEach(a=>{a.href='https://wa.me/'+CASA_BELLA.whatsapp;a.style.display='';});
+}
+
+const burger=document.getElementById('burger'),drawer=document.getElementById('drawer');
+/* router */
+const pages = ['home','about','services','gallery','contact'];
+const io = new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+function observe(scope){scope.querySelectorAll('.reveal:not(.in)').forEach(el=>io.observe(el));}
+function go(name, push){
+  if(!pages.includes(name)) name='home';
+  document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id==='p-'+name));
+  document.querySelectorAll('.menu a').forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+name));
+  closeDrawer();
+  window.scrollTo({top:0,behavior:'instant'});
+  if(push) history.pushState(null,'','#'+name);
+  try{localStorage.setItem('cb-page',name);}catch(e){}
+  observe(document.getElementById('p-'+name));
+}
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[data-link]'); if(!a) return;
+  const h=a.getAttribute('href'); if(!h||!h.startsWith('#')) return;
+  e.preventDefault();
+  if(a.dataset.svc){sel.value=a.dataset.svc;}
+  go(h.slice(1),true);
+});
+window.addEventListener('popstate',()=>go(location.hash.slice(1)||'home',false));
+let start = location.hash.slice(1); if(!pages.includes(start)){try{start=localStorage.getItem('cb-page')||'home'}catch(e){start='home'}}
+go(start,false);
+
+/* header */
+const hdr=document.getElementById('hdr');
+addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>10),{passive:true});
+function closeDrawer(){drawer.classList.remove('open');burger.classList.remove('open');burger.setAttribute('aria-expanded','false');drawer.setAttribute('aria-hidden','true');document.body.style.overflow='';}
+burger.addEventListener('click',()=>{const o=!drawer.classList.contains('open');drawer.classList.toggle('open',o);burger.classList.toggle('open',o);burger.setAttribute('aria-expanded',o);drawer.setAttribute('aria-hidden',!o);document.body.style.overflow=o?'hidden':'';});
+
+/* before/after */
+document.querySelectorAll('.ba input').forEach(r=>{
+  const set=()=>r.parentElement.style.setProperty('--pos',r.value+'%');
+  r.addEventListener('input',set); set();
+});
+
+/* form */
+const form=document.getElementById('quote');
+const today=new Date().toISOString().split('T')[0]; document.getElementById('f-date').min=today;
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  let ok=true;
+  form.querySelectorAll('[required]').forEach(el=>{
+    const f=el.closest('.field'); let v=el.value.trim()!=='';
+    if(el.type==='email') v=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value);
+    if(el.type==='tel') v=el.value.replace(/\D/g,'').length>=7;
+    f.classList.toggle('err',!v); if(!v) ok=false;
+  });
+  if(!ok){form.querySelector('.err input,.err select').focus();return;}
+  const data=Object.fromEntries(new FormData(form));
+  console.log('Quote request', data); // connect to Formspree / email service for production
+  document.getElementById('s-name').textContent=data.name.split(' ')[0];
+  form.classList.add('sent');
+});
+form.addEventListener('input',e=>{const f=e.target.closest('.field');if(f)f.classList.remove('err');});
+document.getElementById('again').addEventListener('click',()=>{form.reset();form.classList.remove('sent');});
+</script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
